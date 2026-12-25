@@ -1,215 +1,170 @@
  <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Luiz%20Henrique&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Computer%20Science%20Student%20%7C%20Backend%20Developer%20in%20the%20making&descAlignY=60&descSize=18" width="100%" alt="Header"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=180&section=header&text=Luiz%20Henrique&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Estudante%20de%20Ci%C3%AAncia%20da%20Computa%C3%A7%C3%A3o%20%7C%20Desenvolvimento%20de%20Software&descAlignY=60&descSize=15" width="100%"/>
 
-<a href="https://git.io/typing-svg">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Java+%26+Spring+Boot+%E2%98%95;Full+Stack+with+React+%26+TypeScript;Building+real-world+software;Looking+for+my+first+internship+%F0%9F%9A%80" alt="Typing SVG"/>
-</a>
+### Construindo projetos. Resolvendo problemas. Evoluindo como desenvolvedor.
+
+<a href="README.md"><img src="https://img.shields.io/badge/🇺🇸_English-0A66C2?style=for-the-badge" alt="English"/></a>
+<a href="README.pt-BR.md"><img src="https://img.shields.io/badge/🇧🇷_Português-009739?style=for-the-badge" alt="Português"/></a>
+
+<br/>
+
+<a href="https://www.linkedin.com/in/luizhenriquetech/"><img src="https://img.shields.io/badge/LinkedIn-Conectar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+<a href="mailto:luiz.sousa1505@gmail.com"><img src="https://img.shields.io/badge/Email-Contato-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+<a href="https://github.com/luizhtech"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
+
+</div>
+
+---
+
+## 👨‍💻 Sobre mim
+
+Olá! Sou Luiz Henrique, estudante de **Ciência da Computação, iniciando o 3º semestre**, interessado em engenharia de software e no desenvolvimento de soluções para problemas reais.
+
+Minha jornada na tecnologia vai além de estudar linguagens de programação. Gosto de transformar ideias em aplicações funcionais, entender como os sistemas funcionam por trás das interfaces e aprimorar continuamente minhas habilidades.
+
+Atualmente, estou direcionando meus estudos para **Desenvolvimento Back-end com Java, Spring Boot e PostgreSQL**, sem deixar de desenvolver meus conhecimentos em Full Stack.
+
+- 🎓 Estudante de Ciência da Computação — 3º semestre.
+- ☕ Foco atual em Java e Spring Boot.
+- 🗄️ Interesse em bancos de dados, APIs REST e arquitetura de software.
+- 💻 Experiência prática com desenvolvimento web freelancer.
+- 🤖 Interesse em aplicações que utilizam inteligência artificial.
+- 🚀 Em busca de oportunidades de estágio em Desenvolvimento de Software.
+
+## 🛠️ Tecnologias e ferramentas
+
+**Backend**
+
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+
+**Frontend**
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+
+**Ferramentas e plataformas**
+
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+
+---
+
+## 🚀 Projetos em destaque
+
+### 💰 FinCore — API de Gestão Financeira
+
+Uma API REST para gerenciamento financeiro, desenvolvida com Java e Spring Boot.
+
+O projeto tem como objetivo aplicar conceitos de desenvolvimento Back-end, arquitetura de aplicações e gerenciamento de dados financeiros.
+
+**Principais funcionalidades:**
+- Gerenciamento de transações (CRUD).
+- Integração com PostgreSQL.
+- Spring Data JPA.
+- DTOs e validação de dados.
+- Tratamento global de exceções.
+- Resumo financeiro.
+- Paginação de transações.
+
+**Tecnologias:** Java, Spring Boot, PostgreSQL e Maven.
+
+🚧 Em desenvolvimento.
+
+[Conheça meus repositórios](https://github.com/luizhtech?tab=repositories)
+
+### 🤖 JobHunter AI — Plataforma Inteligente de Busca de Vagas
+
+Uma aplicação desenvolvida para ajudar candidatos a encontrar e avaliar oportunidades profissionais de acordo com seus perfis.
+
+O projeto explora como automação e inteligência artificial podem melhorar o processo de busca por emprego.
+
+**Principais funcionalidades:**
+- Agregação de oportunidades profissionais.
+- Gerenciamento de perfil do candidato.
+- Upload de currículo.
+- Análise de compatibilidade com vagas.
+- Acompanhamento de candidaturas.
+- Integração com plataformas de emprego.
+- Recursos baseados em inteligência artificial.
+
+**Tecnologias:** Python, FastAPI, PostgreSQL, SQLAlchemy, Alembic e Docker.
+
+🚧 Em desenvolvimento.
+
+[Conheça meus repositórios](https://github.com/luizhtech?tab=repositories)
+
+### 👕 Poikilos — Desenvolvimento de E-commerce
+
+Projeto real de e-commerce para uma marca de roupas, no qual contribuo com o desenvolvimento e a manutenção do site.
+
+**Minhas contribuições:**
+- Personalização e melhorias no site.
+- Implementação de novas funcionalidades.
+- Integração com banco de dados.
+- Integração de autenticação.
+- Integração de checkout e pagamentos.
+- Correção de erros e manutenção contínua.
+
+**Tecnologias:** HTML, CSS, JavaScript, Supabase, Git e Vercel.
+
+[Visitar Poikilos](https://poikilos.com.br)
+
+---
+
+## 📊 Estatísticas do GitHub
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=luizhtech&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0f172a"/>
+
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=luizhtech&layout=compact&theme=tokyonight&hide_border=true&bg_color=0f172a"/>
+
+</div>
+
+---
+
+## 🎯 Meus objetivos
+
+Acredito que se tornar um bom desenvolvedor exige mais do que saber escrever código.
+
+É sobre entender problemas, construir soluções, aprender com os erros e evoluir a cada projeto.
+
+Meus objetivos atuais são:
+
+- Aprofundar meus conhecimentos em Java e Spring Boot.
+- Melhorar meu entendimento sobre arquitetura de software.
+- Desenvolver projetos práticos com aplicações reais.
+- Fortalecer minhas habilidades de resolução de problemas.
+- Iniciar minha carreira profissional na área de desenvolvimento de software.
+
+## 📫 Vamos nos conectar!
+
+Estou sempre aberto a novas oportunidades, colaborações e conversas sobre tecnologia.
+
+Se você se interessou pelos meus projetos ou possui alguma oportunidade na área de desenvolvimento de software, fique à vontade para entrar em contato!
+
+<div align="center">
+
+<a href="https://www.linkedin.com/in/luizhenriquetech/"><img src="https://img.shields.io/badge/LinkedIn-Vamos_conversar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+<a href="mailto:luiz.sousa1505@gmail.com"><img src="https://img.shields.io/badge/Email-Enviar_mensagem-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 
 <br/><br/>
 
-<a href="https://www.linkedin.com/in/luizhenriquetech/">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-</a>
-<a href="https://github.com/luizhtech">
-<img src="https://img.shields.io/badge/GitHub-luizhtech-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-</a>
-<a href="mailto:luiz.sousa1505@gmail.com">
-<img src="https://img.shields.io/badge/Email-Contact%20me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-</a>
-<img src="https://img.shields.io/badge/Open%20to-Internships-22C55E?style=for-the-badge" alt="Open to internships"/>
+*Aprendendo na prática. Construindo com propósito.*
 
-</div>
-
----
-
-## 👨‍💻 About Me
-
-I'm a **Computer Science student** (2nd semester) passionate about software development and problem-solving.
-
-I have practical experience building and maintaining web applications, including freelance work involving e-commerce development, feature improvements and database integration.
-
-Currently, I'm focusing on **Backend Development with Java, Spring Boot and PostgreSQL**, while continuing to develop my Full Stack skills.
-
-```java
-public class LuizHenrique {
-
-    String role = "Computer Science Student";
-    String focus = "Backend Development";
-
-    String[] stack = {
-        "Java",
-        "Spring Boot",
-        "PostgreSQL",
-        "React",
-        "TypeScript"
-    };
-
-    String building = "FinCore - Financial Management API";
-
-    boolean lookingForInternship = true;
-
-    public String motto() {
-        return "Learning every day. Building projects. Growing one step at a time.";
-    }
-}
-```
-
-- 🎯 Looking for an **internship in Software Development**
-- 💼 Freelance Web Developer with practical client experience
-- ☕ Currently focusing on **Java and Spring Boot**
-- 🗄️ Learning database integration and REST API development
-- 🤖 Interested in AI-powered applications
-- 🌱 Always learning and improving my software development skills
-
----
-
-## 🧰 Tech Stack
-
-### ⚙️ Backend — Current Focus
-
-<p>
-<img src="https://skillicons.dev/icons?i=java,spring,postgres,nodejs&theme=dark" alt="Java, Spring, PostgreSQL and Node.js"/>
-</p>
-
-### 🎨 Frontend & Web
-
-<p>
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react&theme=dark" alt="HTML, CSS, JavaScript, TypeScript and React"/>
-</p>
-
-### 🛠️ Tools & Platforms
-
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,supabase,firebase,vercel&theme=dark" alt="Git, GitHub, VS Code, Supabase, Firebase and Vercel"/>
-</p>
-
----
-
-## 🌟 Featured Projects
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 💰 FinCore
-
-**Financial Management API**
-
-A REST API for financial management, developed with Java and Spring Boot.
-
-Currently focused on learning and applying backend development concepts.
-
-**Main features:**
-
-- Transaction CRUD operations
-- PostgreSQL database integration
-- Spring Data JPA
-- DTOs for request and response handling
-- Data validation
-- Global exception handling
-- Layered application architecture
-
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-
-🚧 **Status:** In development
-
-</td>
-<td width="50%" valign="top">
-
-### 🤖 AI Landing Page Generator
-
-**Prompt in, landing page out**
-
-A web application that uses AI to generate customized landing pages based on user prompts.
-
-**Main features:**
-
-- Dynamic content generation
-- AI API integration
-- User prompt processing
-- Responsive interface
-- Automated page generation
-
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-
-🧠 Powered by the **Grok API**
-
-[📂 View repository](https://github.com/luizhtech/Gerador-de-Paginas-)
-
-</td>
-</tr>
-</table>
-
-### 👕 Poikilos — E-commerce
-
-A real-world e-commerce project for a clothing brand.
-
-**My work includes:**
-
-- Website customization and development
-- Interface improvements
-- Feature implementation
-- Database and authentication integration
-- Checkout and payment integration
-- Ongoing maintenance and bug fixes
-
-**Technologies:** HTML, CSS, JavaScript, Supabase, Git and Vercel.
-
-🌐 [Visit Poikilos](https://poikilos.com.br)
-
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=luizhtech&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0f172a" alt="GitHub stats"/>
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=luizhtech&layout=compact&theme=tokyonight&hide_border=true&bg_color=0f172a" alt="Top languages"/>
-
-</div>
-
----
-
-## 📫 Let's Connect
-
-I'm always open to learning opportunities, collaboration and connecting with other developers.
-
-If you have an internship opportunity, a project idea or simply want to talk about technology, feel free to reach out!
-
-<div align="center">
-
-<a href="https://www.linkedin.com/in/luizhenriquetech/">
-<img src="https://img.shields.io/badge/LinkedIn-Let's%20talk-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-</a>
-
-<a href="mailto:luiz.sousa1505@gmail.com">
-<img src="https://img.shields.io/badge/Email-Contact%20me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-</a>
-
-<a href="https://github.com/luizhtech">
-<img src="https://img.shields.io/badge/GitHub-Follow%20me-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-</a>
-
-</div>
-
----
-
-<div align="center">
-
-⭐ *Learning, building and improving every day.*
-
-</div>
-<br/><br/>
-
-<i>Learning every day. Building projects. Growing one step at a time.</i>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer" width="100%" alt="Footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=100&section=footer" width="100%"/>
 
 </div>
