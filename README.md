@@ -1,38 +1,38 @@
  <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=180&section=header&text=Luiz%20Henrique&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Estudante%20de%20Ci%C3%AAncia%20da%20Computa%C3%A7%C3%A3o%20%7C%20Desenvolvimento%20de%20Software&descAlignY=60&descSize=15" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=180&section=header&text=Luiz%20Henrique&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Computer%20Science%20Student%20%7C%20Software%20Development&descAlignY=60&descSize=16" width="100%"/>
 
-### Construindo projetos. Resolvendo problemas. Evoluindo como desenvolvedor.
+### Building projects. Solving problems. Growing as a developer.
 
 <a href="README.md"><img src="https://img.shields.io/badge/🇺🇸_English-0A66C2?style=for-the-badge" alt="English"/></a>
 <a href="README.pt-BR.md"><img src="https://img.shields.io/badge/🇧🇷_Português-009739?style=for-the-badge" alt="Português"/></a>
 
 <br/>
 
-<a href="https://www.linkedin.com/in/luizhenriquetech/"><img src="https://img.shields.io/badge/LinkedIn-Conectar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-<a href="mailto:luiz.sousa1505@gmail.com"><img src="https://img.shields.io/badge/Email-Contato-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+<a href="https://www.linkedin.com/in/luizhenriquetech/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+<a href="mailto:luiz.sousa1505@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 <a href="https://github.com/luizhtech"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
 
 </div>
 
 ---
 
-## 👨‍💻 Sobre mim
+## 👨‍💻 About Me
 
-Olá! Sou Luiz Henrique, estudante de **Ciência da Computação, iniciando o 3º semestre**, interessado em engenharia de software e no desenvolvimento de soluções para problemas reais.
+Hi! I'm Luiz Henrique, a **Computer Science student currently starting my 3rd semester**, interested in software engineering and building solutions that solve real-world problems.
 
-Minha jornada na tecnologia vai além de estudar linguagens de programação. Gosto de transformar ideias em aplicações funcionais, entender como os sistemas funcionam por trás das interfaces e aprimorar continuamente minhas habilidades.
+My journey in technology goes beyond studying programming languages. I enjoy turning ideas into functional applications, understanding how systems work behind the scenes, and continuously improving my development skills.
 
-Atualmente, estou direcionando meus estudos para **Desenvolvimento Back-end com Java, Spring Boot e PostgreSQL**, sem deixar de desenvolver meus conhecimentos em Full Stack.
+Currently, I'm focusing on **Backend Development with Java, Spring Boot and PostgreSQL**, while continuing to develop my Full Stack skills.
 
-- 🎓 Estudante de Ciência da Computação — 3º semestre.
-- ☕ Foco atual em Java e Spring Boot.
-- 🗄️ Interesse em bancos de dados, APIs REST e arquitetura de software.
-- 💻 Experiência prática com desenvolvimento web freelancer.
-- 🤖 Interesse em aplicações que utilizam inteligência artificial.
-- 🚀 Em busca de oportunidades de estágio em Desenvolvimento de Software.
+- 🎓 Computer Science student — 3rd semester.
+- ☕ Focused on Java and Spring Boot.
+- 🗄️ Interested in databases, REST APIs and software architecture.
+- 💻 Experience with freelance web development.
+- 🤖 Interested in AI-powered applications.
+- 🚀 Open to Software Development Internship opportunities.
 
-## 🛠️ Tecnologias e ferramentas
+## 🛠️ Technologies & Tools
 
 **Backend**
 
@@ -51,7 +51,7 @@ Atualmente, estou direcionando meus estudos para **Desenvolvimento Back-end com 
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 
-**Ferramentas e plataformas**
+**Tools & Platforms**
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
@@ -62,69 +62,69 @@ Atualmente, estou direcionando meus estudos para **Desenvolvimento Back-end com 
 
 ---
 
-## 🚀 Projetos em destaque
+## 🚀 Featured Projects
 
-### 💰 FinCore — API de Gestão Financeira
+### 💰 FinCore — Financial Management API
 
-Uma API REST para gerenciamento financeiro, desenvolvida com Java e Spring Boot.
+A financial management REST API developed with Java and Spring Boot.
 
-O projeto tem como objetivo aplicar conceitos de desenvolvimento Back-end, arquitetura de aplicações e gerenciamento de dados financeiros.
+The project focuses on backend engineering, application architecture and reliable financial data management.
 
-**Principais funcionalidades:**
-- Gerenciamento de transações (CRUD).
-- Integração com PostgreSQL.
+**Key features:**
+- Transaction management (CRUD).
+- PostgreSQL integration.
 - Spring Data JPA.
-- DTOs e validação de dados.
-- Tratamento global de exceções.
-- Resumo financeiro.
-- Paginação de transações.
+- DTOs and data validation.
+- Global exception handling.
+- Financial summaries.
+- Transaction pagination.
 
-**Tecnologias:** Java, Spring Boot, PostgreSQL e Maven.
+**Technologies:** Java, Spring Boot, PostgreSQL, Maven.
 
-🚧 Em desenvolvimento.
+🚧 In development.
 
-[Conheça meus repositórios](https://github.com/luizhtech?tab=repositories)
+[Explore my repositories](https://github.com/luizhtech?tab=repositories)
 
-### 🤖 JobHunter AI — Plataforma Inteligente de Busca de Vagas
+### 🤖 JobHunter AI — Intelligent Job Search Platform
 
-Uma aplicação desenvolvida para ajudar candidatos a encontrar e avaliar oportunidades profissionais de acordo com seus perfis.
+An application designed to help candidates discover and evaluate job opportunities based on their professional profiles.
 
-O projeto explora como automação e inteligência artificial podem melhorar o processo de busca por emprego.
+The project explores how automation and AI can improve the job-search process.
 
-**Principais funcionalidades:**
-- Agregação de oportunidades profissionais.
-- Gerenciamento de perfil do candidato.
-- Upload de currículo.
-- Análise de compatibilidade com vagas.
-- Acompanhamento de candidaturas.
-- Integração com plataformas de emprego.
-- Recursos baseados em inteligência artificial.
+**Key features:**
+- Job opportunity aggregation.
+- Candidate profile management.
+- Resume upload.
+- Job compatibility scoring.
+- Job application tracking.
+- Integration with job platforms.
+- AI-powered capabilities.
 
-**Tecnologias:** Python, FastAPI, PostgreSQL, SQLAlchemy, Alembic e Docker.
+**Technologies:** Python, FastAPI, PostgreSQL, SQLAlchemy, Alembic, Docker.
 
-🚧 Em desenvolvimento.
+🚧 In development.
 
-[Conheça meus repositórios](https://github.com/luizhtech?tab=repositories)
+[Explore my repositories](https://github.com/luizhtech?tab=repositories)
 
-### 👕 Poikilos — Desenvolvimento de E-commerce
+### 👕 Poikilos — E-commerce Development
 
-Projeto real de e-commerce para uma marca de roupas, no qual contribuo com o desenvolvimento e a manutenção do site.
+A real-world e-commerce project for a clothing brand, where I contribute to website development and maintenance.
 
-**Minhas contribuições:**
-- Personalização e melhorias no site.
-- Implementação de novas funcionalidades.
-- Integração com banco de dados.
-- Integração de autenticação.
-- Integração de checkout e pagamentos.
-- Correção de erros e manutenção contínua.
+**My contributions:**
+- Website customization and improvements.
+- New feature implementation.
+- Database integration.
+- Authentication integration.
+- Checkout and payment integration.
+- Bug fixes and ongoing maintenance.
 
-**Tecnologias:** HTML, CSS, JavaScript, Supabase, Git e Vercel.
+**Technologies:** HTML, CSS, JavaScript, Supabase, Git and Vercel.
 
-[Visitar Poikilos](https://poikilos.com.br)
+[Visit Poikilos](https://poikilos.com.br)
 
 ---
 
-## 📊 Estatísticas do GitHub
+## 📊 GitHub Statistics
 
 <div align="center">
 
@@ -136,34 +136,34 @@ Projeto real de e-commerce para uma marca de roupas, no qual contribuo com o des
 
 ---
 
-## 🎯 Meus objetivos
+## 🎯 What I'm Working Towards
 
-Acredito que se tornar um bom desenvolvedor exige mais do que saber escrever código.
+I believe that becoming a good developer requires more than knowing how to write code.
 
-É sobre entender problemas, construir soluções, aprender com os erros e evoluir a cada projeto.
+It's about understanding problems, building solutions, learning from mistakes and improving with every project.
 
-Meus objetivos atuais são:
+My current goals are:
 
-- Aprofundar meus conhecimentos em Java e Spring Boot.
-- Melhorar meu entendimento sobre arquitetura de software.
-- Desenvolver projetos práticos com aplicações reais.
-- Fortalecer minhas habilidades de resolução de problemas.
-- Iniciar minha carreira profissional na área de desenvolvimento de software.
+- Deepen my knowledge of Java and Spring Boot.
+- Improve my understanding of software architecture.
+- Build practical projects with real-world applications.
+- Strengthen my problem-solving skills.
+- Start my professional career in software development.
 
-## 📫 Vamos nos conectar!
+## 📫 Let's Connect!
 
-Estou sempre aberto a novas oportunidades, colaborações e conversas sobre tecnologia.
+I'm always open to new opportunities, collaborations and conversations about technology.
 
-Se você se interessou pelos meus projetos ou possui alguma oportunidade na área de desenvolvimento de software, fique à vontade para entrar em contato!
+If you're interested in my projects or have an opportunity in software development, feel free to reach out.
 
 <div align="center">
 
-<a href="https://www.linkedin.com/in/luizhenriquetech/"><img src="https://img.shields.io/badge/LinkedIn-Vamos_conversar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-<a href="mailto:luiz.sousa1505@gmail.com"><img src="https://img.shields.io/badge/Email-Enviar_mensagem-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+<a href="https://www.linkedin.com/in/luizhenriquetech/"><img src="https://img.shields.io/badge/LinkedIn-Let's_connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+<a href="mailto:luiz.sousa1505@gmail.com"><img src="https://img.shields.io/badge/Email-Send_a_message-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 
 <br/><br/>
 
-*Aprendendo na prática. Construindo com propósito.*
+*Learning through practice. Building with purpose.*
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=100&section=footer" width="100%"/>
 
